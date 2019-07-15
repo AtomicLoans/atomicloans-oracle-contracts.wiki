@@ -17,3 +17,5 @@ The oracles have 10 price feeds
 * Kraken
 
 The premise of the oracles, is to allow for any party to update the oracles by calling `pack(uint128 pmt_, ERC20 tok_)` while specifying the amount you're willing to pay to Chainlink/Oraclize, and the stablecoin you'd like to be repaid in. 
+
+The `Medianizer` contract has the `values` of all the oracle contract addresses. The purpose of this contract is to `calculate` the median `val` of all the `oracles` when `poke` is called. 
