@@ -46,19 +46,19 @@ Getters:
 
 Vars:
 
-   dis             a
-   gain            a
-   lag             a
-   lval            a
+   dis             disbursement amount before premium
+   gain            disbursement amount in stablecoin WAD after premium
+   lag             delay before oracle can be updated again
+   lval            payment value
    med             medianizer contract
    medm            MakerDAO medianizer contract
-   owed            a
-   pmt             a
-   posted          a
+   owed            address of latest oracle updater
+   pmt             payment for updating oracle
+   posted          `post` function called by oracle updating service
    tok             token to be rewarded with after successfully updating oracle
-   told            a
-   val             a
-   zzz             a
+   told            `tell` function called by oracle updating service
+   val             current price of BTC in WAD
+   zzz             timestamp of oracle expiration
 
 
 Constants:
